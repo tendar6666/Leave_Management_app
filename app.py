@@ -37,7 +37,7 @@ st.markdown(
 )
 
 st.link_button(
-    "🚀 Open OAG Leave & Tour System 2.0 (གུང་གསེང་དང་ཕྱོགས་བསྐྱོད་མ་ལག)",
+    "🚀 Open OAG Leave & Tour System 2.0 (གུང་གསེང་དང་ཕྱོགས་བསྐྱོད་མཉན་ཆས། ༢་༠ )",
     TARGET_URL,
     type="primary",
     use_container_width=True,
